@@ -1,0 +1,18 @@
+{
+    "name": "GhostHunter-Beacon",
+    "version": "1.0.0",
+    "description": "Ghost Hunter: the hidden ghost beacon (micro:bit V2)",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*"
+    },
+    "files": [
+        "proto.ts",
+        "main.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}

@@ -1,0 +1,43 @@
+{
+    "name": "Ghost Hunter",
+    "version": "1.0.0",
+    "description": "Ghost Hunter: a real-world radio radar for the Cytron ARCADE:BIT",
+    "dependencies": {
+        "hw---arcadebit": "file:hw/arcadebit",
+        "radio": "*",
+        "device": "*"
+    },
+    "files": [
+        "proto.ts",
+        "tune.ts",
+        "leds.ts",
+        "art.ts",
+        "sfx.ts",
+        "nav.ts",
+        "sig.ts",
+        "game.ts",
+        "main.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "palette": [
+        "#000000",
+        "#ffffff",
+        "#ff3b3b",
+        "#ffd23f",
+        "#3fa9ff",
+        "#19ff7a",
+        "#0f9a4c",
+        "#0b4a26",
+        "#04170c",
+        "#7a4fd6",
+        "#dcd0ff",
+        "#ff7ad9",
+        "#5f6f7f",
+        "#b4c2d0",
+        "#12171f",
+        "#000000"
+    ]
+}

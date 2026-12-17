@@ -1,0 +1,9 @@
+{
+  "name": "ghosthunter-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "pxt target arcade && pxt install",
+    "build": "node -e \"require('fs').copyFileSync('../shared/proto.ts','proto.ts')\" && pxt build --cloud && node -e \"require('fs').copyFileSync('built/binary.hex','../GhostHunter-SCANNER-ARCADEBIT.hex')\" && echo Built GhostHunter-SCANNER-ARCADEBIT.hex"
+  }
+}

@@ -1,0 +1,4 @@
+proto.ts
+built/
+pxt_modules/
+node_modules

@@ -1,0 +1,9 @@
+{
+  "name": "ghosthunter-beacon",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "pxt target microbit && pxt install",
+    "build": "node -e \"require('fs').copyFileSync('../shared/proto.ts','proto.ts')\" && pxt build --cloud && node -e \"require('fs').copyFileSync('built/binary.hex','../GhostHunter-BEACON.hex')\" && echo Built GhostHunter-BEACON.hex"
+  }
+}
